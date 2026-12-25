@@ -12,7 +12,8 @@
     "/scripts/ccay/generate_xmas_horse.lua",
     "/scripts/ccay/generate_xmas_llama.lua",
     "/scripts/ccay/generate_xmas_chest_boat_entity.lua",
-    "/scripts/ccay/generate_xmas_chest_boat_item.lua"
+    "/scripts/ccay/generate_xmas_chest_boat_item.lua",
+    "/scripts/ccay/generate_xmas_chests.lua"
   ],
   "structure": {
     "LICENSE": "/licenses/craemonResourcepackLicense",
